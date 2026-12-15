@@ -143,7 +143,7 @@
     <p xml:lang="ka">Yakuake არის ჩამოსაშლელი ტერმინალის ემულატორი, რომელიც დაფუძნებულია KDE Konsole ტექნოლოგიაზე.</p>
     <p xml:lang="ko">Yakuake는 KDE Konsole을 기반으로 한 드롭다운 터미널 에뮬레이터입니다.</p>
     <p xml:lang="lt">Yakuake yra nusileidžiantis terminalo emuliatorius paremtas KDE Konsole technologija.</p>
-    <p xml:lang="lv">„Yakuake“ ir Izkrītošs termināļa emulators, kam pamatā ir KDE „Konsole“ tehnoloģija.</p>
+    <p xml:lang="lv">„Yakuake“ ir izkrītošs termināļa emulators, kam pamatā ir KDE „Konsole“ tehnoloģija.</p>
     <p xml:lang="nl">Yakuake is een uitvouwbare terminalemulator, gebaseerd op de technologie van KDE Konsole.</p>
     <p xml:lang="nn">Rullegardinbasert terminalemulator basert på KDE Konsole-teknologien.</p>
     <p xml:lang="pa">ਯਾਕੁਕੇ ਕੇਡੀਈ ਕਨਸੋਲ ਤਕਨਾਲੋਜੀ ਅਧਾਰਿਤ ਲਟਕਦਾ ਟਰਮੀਨਲ ਏਮੂਲੇਟਰ ਹੈ।</p>
@@ -448,7 +448,7 @@
       <li xml:lang="ka">დახვეწილი D-Bus ინტერფეისი</li>
       <li xml:lang="ko">D-Bus 인터페이스</li>
       <li xml:lang="lt">Įmantri D-Bus sąsaja</li>
-      <li xml:lang="lv">Inteliģenta „D-Bus“ saskarne</li>
+      <li xml:lang="lv">Plaša „D-Bus“ saskarne</li>
       <li xml:lang="nl">Intelligent D-Bus-interface</li>
       <li xml:lang="nn">Avansert D-Bus-grensesnitt</li>
       <li xml:lang="pl">Zaawansowany interfejs D-Bus</li>
