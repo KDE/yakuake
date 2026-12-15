@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the yakuake package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: yakuake\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:30+0000\n"
-"PO-Revision-Date: 2025-02-19 16:52+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -89,7 +90,7 @@ msgstr "Apdares arhīva datni nevar atvērt."
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "Cannot Install Skin"
-msgstr "Apdari neizdodas ieinstalēt"
+msgstr "Nevar instalēt apdari"
 
 #: app/config/appearancesettings.cpp:376
 #, kde-kuit-format
@@ -123,7 +124,7 @@ msgstr[2] ""
 #, kde-format
 msgctxt "@title:group Group box label"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_TerminalHighlightOnManualActivation)
 #: app/config/appearancesettings.ui:35
@@ -136,7 +137,7 @@ msgid ""
 "switching to a session with multiple terminals."
 msgstr ""
 "Šīs opcijas ieslēgšana liks „Yakuake“ pāri no jauna fokusētam terminālim uz "
-"mirkli parādīt krāsainu pārklājumu, kad pārvietojaties star vairākiem "
+"mirkli parādīt krāsainu pārklājumu, kad pārvietojaties starp vairākiem "
 "termināļiem vienā sesijā, kā arī pāri pašreiz fokusētajam terminālim, kad "
 "pārslēdzaties uz sesiju ar vairākiem termināļiem."
 
@@ -190,7 +191,7 @@ msgstr "Ja atbalstīts, izmantot apdares caurspīdīgumu"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Background color opacity:"
-msgstr "Fona krāsas necaurspīdīgums"
+msgstr "Fona krāsas necaurspīdīgums:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_BackgroundColorOpacity)
 #: app/config/appearancesettings.ui:136
@@ -202,9 +203,9 @@ msgid ""
 "This allows influencing the opacity and color tint of translucent areas of "
 "the skin."
 msgstr ""
-"Izmantojot caurspīdīgumu, fona krāsu programma aizpildīs, izmantojot doto "
-"necaurspīdību, pirms programma uz fona zīmē apdares elementus. Tas ļauj "
-"necaurspīdību un caurspīdīgo zonu nokrāsu ietekmēt apdarei."
+"Izmantojot caurspīdīgumu, fons tiek aizpildīts ar fona krāsu ar norādīto "
+"necaurspīdīgumu, pirms uz tā tiek zīmēti apdares elementi. Tas ļauj ietekmēt "
+"apdares caurspīdīgo zonu necaurspīdīgumu un krāsas toni."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Width)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Height)
@@ -262,11 +263,10 @@ msgid ""
 "may cause the window manager to switch to the virtual desktop it currently "
 "resides on."
 msgstr ""
-"Ja ir ieslēgta šī opcija, saīsnes, ko parasti izmantojat, lai atvērtu vai "
-"sakļautu logu, tam sniegs fokusu, bet ne to aizvērs, ja logam iepriekš "
-"fokusa nebija. Ja vien nav norādīts, lai logs atrastos uz visām virtuālajām "
-"darbvirsmām, šī opcija var likt darbvirsmai pārslēgties uz to virtuālo "
-"darbvirsmu, kurā atrodas logs."
+"Ja šī opcija ir ieslēgta, saīsne, ko parasti izmanto loga atvēršanai un "
+"sakļaušanai, logu fokusēs, nevis aizvērs, ja tas iepriekš ir zaudējis "
+"fokusu. Ja vien logs nav iestatīts rādīties visās virtuālajās darbvirsmās, "
+"logu pārvaldnieks var pārslēgties uz virtuālo darbvirsmu, kurā logs atrodas."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ToggleToFocus)
 #: app/config/behaviorsettings.ui:45
@@ -306,7 +306,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Open window when the mouse pointer touches the screen edge"
-msgstr "Atvērt logu, kad ekrāna rādītājs pieskaras ekrāna malai"
+msgstr "Atvērt logu, kad peles rādītājs pieskaras ekrāna malai"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_RememberFullscreen)
 #: app/config/behaviorsettings.ui:101
@@ -339,7 +339,7 @@ msgstr "Paturēt logu atvērtu pēc pēdējās sesijas aizvēršanas"
 #, kde-format
 msgctxt "@title:group"
 msgid "Dialogs"
-msgstr "Lodziņi"
+msgstr "Dialoglodziņi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ConfirmQuit)
 #: app/config/behaviorsettings.ui:157
@@ -475,7 +475,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Ask the window manager to perform the animation"
-msgstr "Lūgt logu pārvaldniekam pārvaldīt animāciju"
+msgstr "Lūgt logu pārvaldniekam veikt animāciju"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: app/config/windowsettings.ui:283
@@ -503,7 +503,7 @@ msgstr "Pa labi"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Open on screen:"
-msgstr "Atvērt uz ekrāna:"
+msgstr "Atvērt ekrānā:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Screen)
 #: app/config/windowsettings.ui:348
@@ -541,7 +541,7 @@ msgid ""
 "The screen on which the application window will appear. 0 is understood to "
 "be the screen the mouse pointer is on."
 msgstr ""
-"Ekrānus, kurā parādīsies programmas logs. „0“ nozīmē, ka tas parādīsies "
+"Ekrāns, kurā parādīsies programmas logs. „0“ nozīmē, ka tas parādīsies "
 "ekrānā, kurā atrodas peles rādītājs."
 
 #. i18n: ectx: label, entry (Width), group (Window)
@@ -637,7 +637,7 @@ msgstr "Vai turēt programmas logu atvērtu pēc pēdējās sesijas aizvēršana
 #, kde-format
 msgctxt "@label"
 msgid "Use open/retract shortcut to focus window"
-msgstr "Izmantot atvērt/sakļaut saīsini, lai fokusētos uz logu"
+msgstr "Izmantot atvēršanas/sakļaušanas saīsni loga fokusēšanai"
 
 #. i18n: ectx: whatsthis, entry (ToggleToFocus), group (Window)
 #: app/config/yakuake.kcfg:51
@@ -705,14 +705,14 @@ msgstr "Dinamiski ciļņu virsraksti"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether to update tab titles along with the title bar."
-msgstr "Vai atjaunināt ciļņu virsrakstos gar virsrakstjoslu."
+msgstr "Vai atjaunināt ciļņu virsrakstus kopā ar virsrakstjoslu."
 
 #. i18n: ectx: label, entry (ShowSystrayIcon), group (Window)
 #: app/config/yakuake.kcfg:75
 #, kde-format
 msgctxt "@label"
 msgid "Show a system tray icon"
-msgstr "Rādīt sistēmas joslas ikonu"
+msgstr "Rādīt ikonu sistēmas ikonu joslā"
 
 #. i18n: ectx: whatsthis, entry (ShowSystrayIcon), group (Window)
 #: app/config/yakuake.kcfg:76
@@ -737,14 +737,14 @@ msgid ""
 "mouse pointer is moved above it."
 msgstr ""
 "Vai atsevišķam terminālim sesijā būs fokuss, kad virs tā tiek pārvietots "
-"peles rādītājs"
+"peles rādītājs."
 
 #. i18n: ectx: label, entry (OpenAfterStart), group (Behavior)
 #: app/config/yakuake.kcfg:87
 #, kde-format
 msgctxt "@label"
 msgid "Open after start"
-msgstr "Atvērt pēc sākuma"
+msgstr "Atvērt pēc palaišanas"
 
 #. i18n: ectx: whatsthis, entry (OpenAfterStart), group (Behavior)
 #: app/config/yakuake.kcfg:88
@@ -758,7 +758,7 @@ msgstr "Vai pēc programmas palaišanas atvērt programmas logu."
 #, kde-format
 msgctxt "@label"
 msgid "Remember window fullscreen state"
-msgstr "Atcerēties loga pilnekrāna statusu"
+msgstr "Atcerēties loga pilnekrāna stāvokli"
 
 #. i18n: ectx: whatsthis, entry (RememberFullscreen), group (Behavior)
 #: app/config/yakuake.kcfg:93
@@ -795,7 +795,7 @@ msgstr "KNS instalēta apdare"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether the currently active skin was installed via KNS."
-msgstr "Vai pašreiz aktīvā apdare ir instalēts caur KNS."
+msgstr "Vai pašreiz aktīvā apdare ir instalēta caur KNS."
 
 #. i18n: ectx: label, entry (Translucency), group (Appearance)
 #: app/config/yakuake.kcfg:109
@@ -867,7 +867,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Hide the borders defined by the skin"
-msgstr "Paslēpt apdares definētas apmales"
+msgstr "Paslēpt apdares definētās apmales"
 
 #. i18n: ectx: whatsthis, entry (HideSkinBorders), group (Appearance)
 #: app/config/yakuake.kcfg:132
@@ -879,7 +879,8 @@ msgid ""
 "skin and hide all borders."
 msgstr ""
 "Apdare var definēt apmales ap termināli, ieskaitot ciļņu joslu. Šī opcija, "
-"ja ieslēgta, pārrakstīs apmales iestatījumus un apmales paslēps."
+"ja ieslēgta, pārrakstīs apdares definētos apmaļu iestatījumus un paslēps "
+"visas apmales."
 
 #. i18n: ectx: label, entry (TerminalHighlightOpacity), group (Appearance)
 #: app/config/yakuake.kcfg:136
@@ -989,8 +990,8 @@ msgid ""
 "The number of frames of the open/retract animation. One frame is taken to be "
 "10 miliseconds."
 msgstr ""
-"Kadru skaits atvēršanas/sakļaušanas animācijā. Pieņemams, ka viens kadrs "
-"ilgst 10 milisekunžu."
+"Kadru skaits atvēršanas/sakļaušanas animācijā. Tiek pieņemts, ka viens kadrs "
+"ilgst 10 milisekundes."
 
 #. i18n: ectx: label, entry (PollMouse), group (AutoOpen)
 #: app/config/yakuake.kcfg:185
@@ -1026,7 +1027,7 @@ msgid ""
 "determine whether or not it is at the same edge of the screen as the window."
 msgstr ""
 "Intervāls, kurā programma pārbaudīs peles rādītāja novietojumu, lai "
-"noteiktu, vai tas neatrodas pie ekrāna malas."
+"noteiktu, vai tas atrodas pie tās pašas ekrāna malas, kur logs."
 
 #. i18n: ectx: label, entry (FirstRun), group (Dialogs)
 #: app/config/yakuake.kcfg:197
@@ -1047,7 +1048,7 @@ msgstr "Nosaka, vai šī ir pirmā reize, kad palaižat šo programmu."
 #, kde-format
 msgctxt "@label"
 msgid "Confirm quit with multiple sessions"
-msgstr "Apstiprināt iziešanu vairāku sesiju gadījumā."
+msgstr "Apstiprināt iziešanu vairāku sesiju gadījumā"
 
 #. i18n: ectx: whatsthis, entry (ConfirmQuit), group (Dialogs)
 #: app/config/yakuake.kcfg:203
@@ -1064,14 +1065,14 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:window"
 msgid "First Run"
-msgstr "Pirmā palaišanas reize"
+msgstr "Pirmā palaišana"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, titleWidget)
 #: app/firstrundialog.ui:46
 #, kde-format
 msgctxt "@title"
 msgid "Welcome to Yakuake"
-msgstr "Laipni lūgti „Yakuake“"
+msgstr "Laipni lūgti programmā „Yakuake“"
 
 #. i18n: ectx: property (text), widget (QLabel, introLabel)
 #: app/firstrundialog.ui:53
@@ -1081,7 +1082,7 @@ msgid ""
 "Before starting to use the application, you might want to change the "
 "keyboard shortcut used to open and retract the Yakuake window:"
 msgstr ""
-"Pirms programmas lietošanas, apsveriet, vai nevēlaties nomainīt tastatūras "
+"Pirms programmas lietošanas apsveriet, vai nevēlaties nomainīt tastatūras "
 "saīsni „Yakuake“ loga atvēršanai un sakļaušanai:"
 
 #. i18n: ectx: property (text), widget (QLabel, outroLabel)
@@ -1108,7 +1109,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "(c) 2008-2018 The Yakuake Team"
-msgstr "(c) 2008—2018 „Yakuake“ komanda"
+msgstr "(c) 2008–2018 „Yakuake“ komanda"
 
 #: app/main.cpp:36
 #, kde-kuit-format
@@ -1157,7 +1158,7 @@ msgstr "Juan Carlos Torres"
 msgctxt "@info:credit"
 msgid "Tab bar drag and drop support, Prevent Closing toggle"
 msgstr ""
-"Vilkšanas un nomešanas atbalsts ciļņu joslai, aizvēršanas novēršanas slēdzis"
+"Vilkšanas un nomešanas atbalsts ciļņu joslai, aizvēršanas novēršanas pārslēgs"
 
 #: app/main.cpp:42
 #, kde-kuit-format
@@ -1209,9 +1210,9 @@ msgid ""
 "locked to prevent closing them accidentally.</emphasis> These will be killed "
 "if you continue.</warning>"
 msgstr ""
-"<warning>Ir atvērtas vairākas sesijas, <emphasis>no kurām dažas ir norādīts "
-"kā slēgtas, lai izvairītos no to nejaušas aizvēršanas.</emphasis> Ja "
-"turpināsit, tās tiks nobeigtas.</warning>"
+"<warning>Ir atvērtas vairākas sesijas, <emphasis>no kurām dažas ir slēgtas, "
+"lai izvairītos no to nejaušas aizvēršanas.</emphasis> Ja turpināsit, tās "
+"tiks nobeigtas.</warning>"
 
 #: app/mainwindow.cpp:209
 #, kde-kuit-format
@@ -1231,7 +1232,7 @@ msgid ""
 "closing them accidentally. These will be killed if you continue.</warning>"
 msgstr ""
 "<warning>Viena vai vairākas atvērtas sesijas ir slēgtas, lai novērstu to "
-"nejauši aizvēršanu. Ja turpināsit, tās tiks nobeigtas.</warning>"
+"nejaušu aizvēršanu. Ja turpināsit, tās tiks nobeigtas.</warning>"
 
 #: app/mainwindow.cpp:218
 #, kde-kuit-format
@@ -1345,25 +1346,25 @@ msgstr "Pārvietot sesiju pa labi"
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Grow Terminal to the Right"
-msgstr "Audzēt termināli pa labi"
+msgstr "Paplašināt termināli pa labi"
 
 #: app/mainwindow.cpp:365
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Grow Terminal to the Left"
-msgstr "Audzēt termināli pa kreisi"
+msgstr "Paplašināt termināli pa kreisi"
 
 #: app/mainwindow.cpp:374
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Grow Terminal to the Top"
-msgstr "Audzēt termināli augšup"
+msgstr "Paplašināt termināli augšup"
 
 #: app/mainwindow.cpp:383
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Grow Terminal to the Bottom"
-msgstr "Audzēt termināli lejup"
+msgstr "Paplašināt termināli lejup"
 
 #: app/mainwindow.cpp:392
 #, kde-kuit-format
@@ -1399,7 +1400,7 @@ msgstr "Sadalīt pa kreisi/pa labi"
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Split Top/Bottom"
-msgstr "Sadalīt augšējā/apakšējā"
+msgstr "Sadalīt augšā/apakšā"
 
 #: app/mainwindow.cpp:440
 #, kde-kuit-format
@@ -1441,7 +1442,7 @@ msgstr "Pārslēgt virsrakstjoslu"
 #, kde-kuit-format
 msgctxt "@action"
 msgid "Switch to Session %1"
-msgstr "Pārslēgties uz sesiju „%1“"
+msgstr "Pārslēgties uz sesiju %1"
 
 #: app/mainwindow.cpp:645
 #, kde-kuit-format
@@ -1639,7 +1640,7 @@ msgstr "Aizvērt sesiju"
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Closes the active session."
-msgstr "Aizvērt aktīvo sesiju."
+msgstr "Aizver aktīvo sesiju."
 
 #: app/tabbar.cpp:194
 #, kde-kuit-format
@@ -1687,7 +1688,7 @@ msgid ""
 msgstr ""
 "„<application>Yakuake</application>“ neizdevās ielādēt "
 "„<application>Konsole</application>“ komponenti.<nl/>Lai lietotu „Yakuake“, "
-"ir nepieciešams ieinstalēt „<application>Konsole</application>“."
+"ir nepieciešams instalēt „<application>Konsole</application>“."
 
 #: app/titlebar.cpp:23
 #, kde-kuit-format
@@ -1721,7 +1722,7 @@ msgstr "Atvērt izvēlni"
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Opens the main menu."
-msgstr "Atver galveno izvēli."
+msgstr "Atver galveno izvēlni."
 
 #: app/titlebar.cpp:50
 #, kde-kuit-format
