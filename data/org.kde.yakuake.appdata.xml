@@ -57,6 +57,7 @@
   <name xml:lang="tr">Yakuake</name>
   <name xml:lang="ug">Yakuake تارتما تېرمىنال</name>
   <name xml:lang="uk">Yakuake</name>
+  <name xml:lang="uz">Yakuake</name>
   <name xml:lang="zh-CN">Yakuake 下拉式终端</name>
   <name xml:lang="zh-TW">Yakuake</name>
   <summary>Drop-down Terminal</summary>
@@ -108,6 +109,7 @@
   <summary xml:lang="tr">Yukarıdan Aşağı Açılır Uçbirim</summary>
   <summary xml:lang="ug">تارتما تېرمىنال</summary>
   <summary xml:lang="uk">Спадний термінал</summary>
+  <summary xml:lang="uz">Oçiladigan terminal</summary>
   <summary xml:lang="zh-CN">下拉式终端</summary>
   <summary xml:lang="zh-TW">下拉式終端機</summary>
   <description>
@@ -161,6 +163,7 @@
     <p xml:lang="tr">Yakuake KDE Konsole teknolojisi üzerine kurulu, yukarıdan aşağı açılabilen bir uçbirim öykünücüsüdür.</p>
     <p xml:lang="ug">KDE Konsole تېخنىكىسى ئاساسىدىكى تارتما تېرمىنال تەقلىدلەشتۈرگۈچ Yakuake.</p>
     <p xml:lang="uk">Yakuake — спадний замінник термінала, заснований на технології KDE Konsole.</p>
+    <p xml:lang="uz">Yakuake — KDE Konsole texnologiyasiga asoslangan oçiladigan terminal emulyatori.</p>
     <p xml:lang="zh-CN">Yakuake 是一款基于 KDE Konsole 的下拉式终端仿真器。</p>
     <p xml:lang="zh-TW">Yakuake 是一套基於 KDE 的 Konsole 開發出來的下拉式終端模擬器。</p>
     <p>Features:</p>
@@ -212,6 +215,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -262,6 +266,7 @@
       <li xml:lang="tr">Ekranınızın üst bölümünden düzgünce aşağı iner</li>
       <li xml:lang="ug">ئېكراننىڭ چوققىسىدىن سىيلىق ئاستا سىيرىلىدۇ</li>
       <li xml:lang="uk">Плавно розгортається з верхньої частини вашого екрана.</li>
+      <li xml:lang="uz">Ekranning yuqori qismidan silliq tuşadi</li>
       <li xml:lang="zh-CN">从屏幕顶端平滑下拉显示</li>
       <li xml:lang="zh-TW">平滑地從螢幕頂端拉下來</li>
       <li>Tabbed interface</li>
@@ -312,6 +317,7 @@
       <li xml:lang="tr">Sekmeli arayüz</li>
       <li xml:lang="ug">بەتكۈچلۈك ئارايۈز</li>
       <li xml:lang="uk">Інтерфейс із вкладками.</li>
+      <li xml:lang="uz">Varaqli interfeys</li>
       <li xml:lang="zh-CN">标签页式界面</li>
       <li xml:lang="zh-TW">分頁介面</li>
       <li>Configurable dimensions and animation speed</li>
@@ -361,6 +367,7 @@
       <li xml:lang="tr">Yapılandırılabilir boyutlar ve canlandırma hızı</li>
       <li xml:lang="ug">سەپلەشچان ئۆلچىمى ۋە جانلاندۇرۇم سۈرئىتى</li>
       <li xml:lang="uk">Можливість налаштовування розмірів та швидкості анімації.</li>
+      <li xml:lang="uz">Sozlanadigan ölçamlar va animatsiya tezligi</li>
       <li xml:lang="zh-CN">可自定义尺寸和动效速度</li>
       <li xml:lang="zh-TW">設定動畫速度與大小</li>
       <li>Skinnable</li>
@@ -410,6 +417,7 @@
       <li xml:lang="tr">Temalanabilir</li>
       <li xml:lang="ug">ئۆرنەك ئالماشتۇرۇشچان</li>
       <li xml:lang="uk">Можливість використання різних обрамлень («шкірок»).</li>
+      <li xml:lang="uz">Qobiqlar bilan bezatiladigan</li>
       <li xml:lang="zh-CN">可更换主题</li>
       <li xml:lang="zh-TW">Skinnable</li>
       <li>Sophisticated D-Bus interface</li>
@@ -459,6 +467,7 @@
       <li xml:lang="tr">Gelişmiş D-Bus arayüzü</li>
       <li xml:lang="ug">ئالىي D-Bus ئارايۈزى</li>
       <li xml:lang="uk">Продуманий інтерфейс D-Bus.</li>
+      <li xml:lang="uz">Ilğor D-Bus interfeysi</li>
       <li xml:lang="zh-CN">功能完善的 D-Bus 接口</li>
       <li xml:lang="zh-TW">複雜的 D-Bus 介面</li>
     </ul>
