@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: yakuake\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:30+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -191,7 +191,7 @@ msgstr "Ja atbalstīts, izmantot apdares caurspīdīgumu"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Background color opacity:"
-msgstr "Fona krāsas necaurspīdīgums:"
+msgstr "Fona krāsas necaurspīdība:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_BackgroundColorOpacity)
 #: app/config/appearancesettings.ui:136
@@ -204,8 +204,8 @@ msgid ""
 "the skin."
 msgstr ""
 "Izmantojot caurspīdīgumu, fons tiek aizpildīts ar fona krāsu ar norādīto "
-"necaurspīdīgumu, pirms uz tā tiek zīmēti apdares elementi. Tas ļauj ietekmēt "
-"apdares caurspīdīgo zonu necaurspīdīgumu un krāsas toni."
+"necaurspīdību, pirms uz tā tiek zīmēti apdares elementi. Tas ļauj ietekmēt "
+"apdares caurspīdīgo zonu necaurspīdību un krāsas toni."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Width)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Height)
@@ -541,7 +541,7 @@ msgid ""
 "The screen on which the application window will appear. 0 is understood to "
 "be the screen the mouse pointer is on."
 msgstr ""
-"Ekrāns, kurā parādīsies programmas logs. „0“ nozīmē, ka tas parādīsies "
+"Ekrāns, kurā parādīsies lietotnes logs. „0“ nozīmē, ka tas parādīsies "
 "ekrānā, kurā atrodas peles rādītājs."
 
 #. i18n: ectx: label, entry (Width), group (Window)
@@ -556,7 +556,7 @@ msgstr "Loga platums"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Width of the application window as a percentage of the screen."
-msgstr "Programmas loga platums procentuāli no ekrāna platuma."
+msgstr "Lietotnes loga platums procentuāli no ekrāna platuma."
 
 #. i18n: ectx: label, entry (Height), group (Window)
 #: app/config/yakuake.kcfg:21
@@ -570,7 +570,7 @@ msgstr "Loga augstums"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Height of the application window as a percentage of the screen."
-msgstr "Programmas loga augstums procentuāli no ekrāna augstuma."
+msgstr "Lietotnes loga augstums procentuāli no ekrāna augstuma."
 
 #. i18n: ectx: label, entry (Position), group (Window)
 #: app/config/yakuake.kcfg:28
@@ -587,7 +587,7 @@ msgid ""
 "Center point of the application window, as a percentage, measured from the "
 "left-hand edge of the screen."
 msgstr ""
-"Programmas loga centra punkts procentuāli, mērot no ekrāna kreisās malas."
+"Lietotnes loga centra punkts procentuāli, mērot no ekrāna kreisās malas."
 
 #. i18n: ectx: label, entry (ShowOnAllDesktops), group (Window)
 #: app/config/yakuake.kcfg:35
@@ -615,7 +615,7 @@ msgstr "Paturēt logu atvērtu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether to keep the application window open when it loses focus."
-msgstr "Vai turēt programmas logu atvērtu, kad tas zaudē fokusu."
+msgstr "Vai turēt lietotnes logu atvērtu, kad tas zaudē fokusu."
 
 #. i18n: ectx: label, entry (KeepOpenAfterLastSessionCloses), group (Window)
 #: app/config/yakuake.kcfg:45
@@ -630,7 +630,7 @@ msgstr "Paturēt logu atvērtu pēc pēdējās sesijas aizvēršanas"
 msgctxt "@info:whatsthis"
 msgid ""
 "Whether to keep the application window open after the last session is closed."
-msgstr "Vai turēt programmas logu atvērtu pēc pēdējās sesijas aizvēršanas."
+msgstr "Vai turēt lietotnes logu atvērtu pēc pēdējās sesijas aizvēršanas."
 
 #. i18n: ectx: label, entry (ToggleToFocus), group (Window)
 #: app/config/yakuake.kcfg:50
@@ -648,7 +648,7 @@ msgid ""
 "application window when it is already open."
 msgstr ""
 "Vai atvēršanas/sakļaušanas tastatūras saīsni var izmantot, lai fokusētos uz "
-"programmas logu, kad tas ir jau atvērts."
+"lietotnes logu, kad tas ir jau atvērts."
 
 #. i18n: ectx: label, entry (KeepAbove), group (Window)
 #: app/config/yakuake.kcfg:55
@@ -663,7 +663,7 @@ msgstr "Paturēt logu virspusē"
 msgctxt "@info:whatsthis"
 msgid ""
 "Whether to keep the application window above other windows on the screen."
-msgstr "Vai turēt programmas logu virs citiem ekrāna logiem."
+msgstr "Vai turēt lietotnes logu virs citiem ekrāna logiem."
 
 #. i18n: ectx: label, entry (ShowTitleBar), group (Window)
 #: app/config/yakuake.kcfg:60
@@ -677,7 +677,7 @@ msgstr "Rādīt virsraksta joslu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether to show the title bar in the application window."
-msgstr "Vai rādīt programmas loga virsrakstjoslu."
+msgstr "Vai rādīt lietotnes loga virsrakstjoslu."
 
 #. i18n: ectx: label, entry (ShowTabBar), group (Window)
 #: app/config/yakuake.kcfg:65
@@ -691,7 +691,7 @@ msgstr "Rādīt ciļņu joslu"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether to show the tab bar in the application window."
-msgstr "Vai programmas logā rādīt ciļņu joslu."
+msgstr "Vai lietotnes logā rādīt ciļņu joslu."
 
 #. i18n: ectx: label, entry (DynamicTabTitles), group (Window)
 #: app/config/yakuake.kcfg:70
@@ -781,7 +781,7 @@ msgstr "Apdare"
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The skin to be used by the application window."
-msgstr "Programmas loga izmantotā apdare."
+msgstr "Lietotnes loga izmantotā apdare."
 
 #. i18n: ectx: label, entry (SkinInstalledWithKns), group (Appearance)
 #: app/config/yakuake.kcfg:104
@@ -830,15 +830,14 @@ msgstr "Fona krāsa, ko programma zīmēs zem apdares elementiem."
 #, kde-format
 msgctxt "@label"
 msgid "Background color opacity"
-msgstr "Fona krāsas necaurspīdīgums"
+msgstr "Fona krāsas necaurspīdība"
 
 #. i18n: ectx: whatsthis, entry (BackgroundColorOpacity), group (Appearance)
 #: app/config/yakuake.kcfg:120
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The opacity of the background color fill when using translucency."
-msgstr ""
-"Fona krāsas aizpildījuma necaurspīdīgums, kad izmantojat caurspīdīgumu."
+msgstr "Fona krāsas aizpildījuma necaurspīdība, kad izmantojat caurspīdīgumu."
 
 #. i18n: ectx: label, entry (TerminalHighlightOnManualActivation), group (Appearance)
 #: app/config/yakuake.kcfg:126
@@ -887,7 +886,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Terminal highlight opacity"
-msgstr "Termināļa izcelšanas necaurspīdīgums"
+msgstr "Termināļa izcelšanas necaurspīdība"
 
 #. i18n: ectx: whatsthis, entry (TerminalHighlightOpacity), group (Appearance)
 #: app/config/yakuake.kcfg:137
@@ -896,7 +895,7 @@ msgctxt "@info:whatsthis"
 msgid "The opacity of the colored overlay used to highlight a terminal."
 msgstr ""
 "Krāsainā pārklājuma, ko programma izmanto termināļa izcelšanai, "
-"necaurspīdīgums."
+"necaurspīdība."
 
 #. i18n: ectx: label, entry (TerminalHighlightDuration), group (Appearance)
 #: app/config/yakuake.kcfg:143
@@ -931,14 +930,14 @@ msgstr "Tastatūras ievades bloka indikatora pārklājuma krāsa."
 #, kde-format
 msgctxt "@label"
 msgid "Keyboard input block indicator opacity"
-msgstr "Tastatūras ievades bloka indikatora necaurspīdīgums"
+msgstr "Tastatūras ievades bloka indikatora necaurspīdība"
 
 #. i18n: ectx: whatsthis, entry (KeyboardInputBlockIndicatorOpacity), group (Appearance)
 #: app/config/yakuake.kcfg:156
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The opacity of the keyboard input block indicator overlay."
-msgstr "Tastatūras ievades bloka indikatora pārklājuma necaurspīdīgums."
+msgstr "Tastatūras ievades bloka indikatora pārklājuma necaurspīdība."
 
 #. i18n: ectx: label, entry (KeyboardInputBlockIndicatorDuration), group (Appearance)
 #: app/config/yakuake.kcfg:162
@@ -1008,7 +1007,7 @@ msgid ""
 "Whether to automatically open the application window when the mouse pointer "
 "is found at the edge of the screen."
 msgstr ""
-"Vai automātiski atvērt programmas logu, kad ekrāna malā novietojat peles "
+"Vai automātiski atvērt lietotnes logu, kad ekrāna malā novietojat peles "
 "rādītāju."
 
 #. i18n: ectx: label, entry (PollInterval), group (AutoOpen)
@@ -1034,14 +1033,14 @@ msgstr ""
 #, kde-format
 msgctxt "@label"
 msgid "Application first run"
-msgstr "Programmas pirmā palaišana"
+msgstr "Lietotnes pirmā palaišana"
 
 #. i18n: ectx: whatsthis, entry (FirstRun), group (Dialogs)
 #: app/config/yakuake.kcfg:198
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Whether this is the first time the application is run."
-msgstr "Nosaka, vai šī ir pirmā reize, kad palaižat šo programmu."
+msgstr "Nosaka, vai šī ir pirmā reize, kad palaižat šo lietotni."
 
 #. i18n: ectx: label, entry (ConfirmQuit), group (Dialogs)
 #: app/config/yakuake.kcfg:202
@@ -1058,7 +1057,7 @@ msgid ""
 "Whether to prompt the user before quitting the application when multiple "
 "sessions are open."
 msgstr ""
-"Vai vaicāt lietotājam apstiprinājumu pirms iziešanas no programmas ar "
+"Vai vaicāt lietotājam apstiprinājumu pirms iziešanas no lietotnes ar "
 "vairākām atvērtām sesijām."
 
 #: app/firstrundialog.cpp:21
@@ -1072,7 +1071,7 @@ msgstr "Pirmā palaišana"
 #, kde-format
 msgctxt "@title"
 msgid "Welcome to Yakuake"
-msgstr "Laipni lūgti programmā „Yakuake“"
+msgstr "Laipni lūdzam lietotnē „Yakuake“"
 
 #. i18n: ectx: property (text), widget (QLabel, introLabel)
 #: app/firstrundialog.ui:53
@@ -1082,7 +1081,7 @@ msgid ""
 "Before starting to use the application, you might want to change the "
 "keyboard shortcut used to open and retract the Yakuake window:"
 msgstr ""
-"Pirms programmas lietošanas apsveriet, vai nevēlaties nomainīt tastatūras "
+"Pirms lietotnes lietošanas apsveriet, vai nevēlaties nomainīt tastatūras "
 "saīsni „Yakuake“ loga atvēršanai un sakļaušanai:"
 
 #. i18n: ectx: property (text), widget (QLabel, outroLabel)
@@ -1535,7 +1534,7 @@ msgid ""
 "that it was installed incorrectly.<nl/><nl/>The application will now quit."
 msgstr ""
 "„<application>Yakuake</application>“ nespēja ielādēt apdari. Iespējams, tā "
-"ir nepareizi instalēta.<nl/><nl/>Programma aizvērsies."
+"ir nepareizi instalēta.<nl/><nl/>Lietotne aizvērsies."
 
 #: app/mainwindow.cpp:981
 #, kde-kuit-format
@@ -1734,4 +1733,4 @@ msgstr "Iziet"
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid "Quits the application."
-msgstr "Aizver programmu."
+msgstr "Aizver lietotni."
