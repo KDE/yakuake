@@ -137,8 +137,9 @@ msgid ""
 "switching to a session with multiple terminals."
 msgstr ""
 "Uşbu parametr yoqilsa, Yakuake seansdagi bir neçta terminallar örtasida "
-"fokusni köçirganda yangi fokuslangan terminal ustida qisqa muddatga rangli "
-"qatlam körsatadi."
+"fokusni köçirganda yangi fokuslangan terminal ustida, şuningdek, bir neçta "
+"terminalli seansga ötganda joriy fokuslangan terminal ustida qisqa muddatga "
+"rangli qatlam körsatadi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TerminalHighlightOnManualActivation)
 #: app/config/appearancesettings.ui:38
@@ -203,7 +204,8 @@ msgid ""
 "the skin."
 msgstr ""
 "Şaffoflikdan foydalanilganda, qobiq elementlari çizilişidan oldin fon rangi "
-"berilgan xiralik bilan töldiriladi."
+"berilgan xiralik bilan töldiriladi. Bu qobiqning şaffof qismlari xiraligi va "
+"rang tusiga taʼsir qiliş imkonini beradi."
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Width)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_Height)
@@ -263,7 +265,10 @@ msgid ""
 "resides on."
 msgstr ""
 "Agar bu parametr yoqilsa, oynani oçiş va yiğiş uçun işlatiladigan tezkor "
-"tugma oyna fokusni yöqotgan bölsa, uni yopiş örniga unga fokus beradi."
+"tugma oyna fokusni yöqotgan bölsa, uni yopiş örniga unga fokus beradi. Oyna "
+"barça virtual iş stollarida körsatilişga sozlanmagan bölsa, bu oyna "
+"boşqaruvçisining u hozir joylaşgan virtual iş stoliga ötişiga olib kelişi "
+"mumkin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ToggleToFocus)
 #: app/config/behaviorsettings.ui:45
@@ -393,7 +398,8 @@ msgid ""
 "profile."
 msgstr ""
 "Agar bu parametr yoqilsa, odatda sarlavha panelida körsatiladigan faol "
-"terminal haqidagi maʼlumot varaqlar panelida ham körsatiladi."
+"terminal tarkibi haqidagi maʼlumot varaqlar panelida ham körsatiladi. "
+"Maʼlumot formatini terminal profilida özgartirişingiz mumkin."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DynamicTabTitles)
 #: app/config/windowsettings.ui:72
@@ -462,7 +468,9 @@ msgid ""
 "strategy of progressively adjusting the window mask."
 msgstr ""
 "Agar bu parametr yoqilsa, Yakuake oyna boşqaruvçisidan oynani oçiş/yiğiş "
-"animatsiyasini bajarişni söraydi."
+"animatsiyasini bajarişni söraydi. Agar oyna boşqaruvçisi söralgan xizmatni "
+"taqdim eta olmasa, Yakuake oyna niqobini bosqiçma-bosqiç moslaştiradigan "
+"animatsiya usuliga qaytadi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseWMAssist)
 #: app/config/windowsettings.ui:273
@@ -853,8 +861,10 @@ msgid ""
 "as over the currently focused terminal when switching to a session with "
 "multiple terminals."
 msgstr ""
-"Seansdagi terminallar örtasida fokusni köçirganda yangi fokuslangan terminal "
-"ustida qisqa muddatga rangli qatlam körsatiş-körsatmaslik."
+"Seansdagi bir neçta terminallar örtasida fokusni köçirganda yangi "
+"fokuslangan terminal ustida, şuningdek bir neçta terminalli seansga ötganda "
+"joriy fokuslangan terminal ustida qisqa muddatga rangli qatlam körsatiş-"
+"körsatmaslik."
 
 #. i18n: ectx: label, entry (HideSkinBorders), group (Appearance)
 #: app/config/yakuake.kcfg:131
@@ -963,7 +973,9 @@ msgid ""
 "adjusting the window mask if the window manager is unable to provide the "
 "requested service."
 msgstr ""
-"Oynani oçiş/yiğiş animatsiyasini oyna boşqaruvçisiga topşiriş-topşirmaslik."
+"Oynani oçiş/yiğiş animatsiyasini oyna boşqaruvçisiga topşiriş-topşirmaslik. "
+"Agar oyna boşqaruvçisi söralgan xizmatni taqdim eta olmasa, Yakuake oyna "
+"niqobini bosqiçma-bosqiç moslaştiradigan animatsiya usuliga qaytadi."
 
 #. i18n: ectx: label, entry (Frames), group (Animation)
 #: app/config/yakuake.kcfg:176
@@ -1548,7 +1560,9 @@ msgid ""
 "only show once for this Yakuake instance.</p>"
 msgstr ""
 "Hozirgina runCommand D-Bus usuli işlatildi. Bu usullarni ommaviy qilişda "
-"xavfsizlik bilan boğliq xavotirlar bor. <p>Uşbu ogohlantiriş faqat bir marta "
+"xavfsizlik bilan boğliq xavotirlar bor. Agar istasangiz, Yakuakeni qayta "
+"kompilyatsiya qiliş orqali usullarni faqat içki foydalanişga ötkazişingiz "
+"mumkin. <p>Uşbu ogohlantiriş Yakuakening uşbu nusxasi uçun faqat bir marta "
 "körsatiladi.</p>"
 
 #: app/sessionstack.cpp:732
